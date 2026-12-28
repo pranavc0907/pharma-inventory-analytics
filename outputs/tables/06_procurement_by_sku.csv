@@ -1,0 +1,61 @@
+sku_id,product_name,category,abc_class,demand_qty,po_count,total_ordered_qty,total_ordered_cr,order_to_demand_ratio
+SKU0001,Amoxicillin 500mg,Antibiotics,B,1800924,62,1817500,1.2,1.01
+SKU0002,Azithromycin 500mg,Antibiotics,A,1295069,96,1317300,2.36,1.02
+SKU0003,Ciprofloxacin 500mg,Antibiotics,B,1173276,63,1223500,0.92,1.04
+SKU0004,Cefixime 200mg,Antibiotics,A,1224068,67,1290900,1.46,1.05
+SKU0005,Doxycycline 100mg,Antibiotics,C,848523,225,794500,0.39,0.94
+SKU0006,Metronidazole 400mg,Antibiotics,C,1735380,245,1669000,0.32,0.96
+SKU0007,Paracetamol 650mg,Analgesics,B,6344369,68,6669000,0.94,1.05
+SKU0008,Ibuprofen 400mg,Analgesics,C,2898862,232,2725000,0.43,0.94
+SKU0009,Diclofenac 50mg,Analgesics,C,2200627,231,2038000,0.23,0.93
+SKU0010,Aceclofenac 100mg,Analgesics,C,2037457,220,1894000,0.4,0.93
+SKU0011,Tramadol 50mg,Analgesics,C,328025,229,305200,0.15,0.93
+SKU0012,Naproxen 250mg,Analgesics,C,694229,246,666000,0.22,0.96
+SKU0013,Metformin 500mg,Antidiabetics,B,4106971,62,4287000,0.49,1.04
+SKU0014,Glimepiride 2mg,Antidiabetics,B,2041730,62,2154500,0.55,1.06
+SKU0015,Sitagliptin 100mg,Antidiabetics,A,576432,63,585000,1.23,1.01
+SKU0016,Insulin Glargine 100IU/ml,Antidiabetics,A,130446,132,130300,6.63,1.0
+SKU0017,Insulin Aspart Pen,Antidiabetics,A,76644,120,77760,5.94,1.01
+SKU0018,Vildagliptin 50mg,Antidiabetics,B,725494,65,792300,0.76,1.09
+SKU0019,Amlodipine 5mg,Cardiovascular,B,3534606,60,3543000,0.46,1.0
+SKU0020,Atorvastatin 20mg,Cardiovascular,A,2766513,78,2911500,1.32,1.05
+SKU0021,Telmisartan 40mg,Cardiovascular,B,2486120,59,2466500,0.9,0.99
+SKU0022,Metoprolol 50mg,Cardiovascular,C,1877600,209,1739000,0.41,0.93
+SKU0023,Clopidogrel 75mg,Cardiovascular,B,1668123,60,1661000,0.96,1.0
+SKU0024,Losartan 50mg,Cardiovascular,B,2262306,61,2314500,0.69,1.02
+SKU0025,Salbutamol Inhaler 100mcg,Respiratory,A,222661,109,228336,3.59,1.03
+SKU0026,Montelukast 10mg,Respiratory,B,1666015,71,1794000,1.41,1.08
+SKU0027,Budesonide Inhaler 200mcg,Respiratory,A,126649,108,133536,4.23,1.05
+SKU0028,Cetirizine 10mg,Respiratory,C,3486254,245,3368000,0.3,0.97
+SKU0029,Levocetirizine 5mg,Respiratory,C,2415595,254,2345000,0.45,0.97
+SKU0030,Dextromethorphan Syrup 100ml,Respiratory,A,569399,102,581760,3.37,1.02
+SKU0031,Pantoprazole 40mg,Gastro,A,4688159,69,4732000,1.74,1.01
+SKU0032,Omeprazole 20mg,Gastro,B,3369889,65,3657000,0.82,1.09
+SKU0033,Ondansetron 4mg,Gastro,C,1278150,246,1218500,0.35,0.95
+SKU0034,ORS Sachet,Gastro,B,1046492,77,1084200,1.29,1.04
+SKU0035,Domperidone 10mg,Gastro,C,2191966,245,2075000,0.37,0.95
+SKU0036,Rabeprazole 20mg,Gastro,B,1715314,61,1736000,0.72,1.01
+SKU0037,Influenza Vaccine PFS,Vaccines & Biologics,A,53439,104,58500,3.98,1.09
+SKU0038,Hepatitis B Vaccine,Vaccines & Biologics,A,103174,97,108500,3.22,1.05
+SKU0039,Rabies Vaccine,Vaccines & Biologics,A,71841,121,74300,4.57,1.03
+SKU0040,Tetanus Toxoid,Vaccines & Biologics,B,178390,64,195300,0.98,1.09
+SKU0041,Typhoid Conjugate Vaccine,Vaccines & Biologics,A,64090,85,67000,2.65,1.05
+SKU0042,Erythropoietin 4000IU,Vaccines & Biologics,A,43032,122,43750,4.37,1.02
+SKU0043,Paclitaxel 100mg Inj,Oncology,A,23603,133,23750,5.57,1.01
+SKU0044,Capecitabine 500mg,Oncology,A,154578,74,157380,1.57,1.02
+SKU0045,Imatinib 400mg,Oncology,A,103539,78,104640,1.51,1.01
+SKU0046,Trastuzumab 440mg,Oncology,A,6331,234,6580,20.84,1.04
+SKU0047,Letrozole 2.5mg,Oncology,C,201453,250,192200,0.4,0.95
+SKU0048,Methotrexate 2.5mg,Oncology,C,125062,230,118800,0.08,0.95
+SKU0049,Vitamin D3 60K,Vitamins & Supplements,A,826261,68,824800,1.27,1.0
+SKU0050,Methylcobalamin 1500mcg,Vitamins & Supplements,B,1996905,61,2028000,0.82,1.02
+SKU0051,Calcium + D3,Vitamins & Supplements,B,2308828,65,2516000,0.8,1.09
+SKU0052,Iron + Folic Acid,Vitamins & Supplements,C,2313413,251,2213000,0.32,0.96
+SKU0053,Multivitamin,Vitamins & Supplements,B,2126361,60,2163500,0.59,1.02
+SKU0054,Zinc 50mg,Vitamins & Supplements,C,1226143,243,1167000,0.2,0.95
+SKU0055,Clobetasol Cream 30g,Dermatology,A,309631,91,331776,2.31,1.07
+SKU0056,Fluconazole 150mg,Dermatology,B,534886,59,551000,0.54,1.03
+SKU0057,Mupirocin Ointment 5g,Dermatology,A,228275,68,235344,1.55,1.03
+SKU0058,Ketoconazole Shampoo 100ml,Dermatology,A,154592,70,156480,1.89,1.01
+SKU0059,Adapalene Gel 15g,Dermatology,B,107655,71,117312,1.07,1.09
+SKU0060,Terbinafine 250mg,Dermatology,C,298966,246,284500,0.35,0.95

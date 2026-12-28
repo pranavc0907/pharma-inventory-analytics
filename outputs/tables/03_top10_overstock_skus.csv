@@ -1,0 +1,11 @@
+sku_id,product_name,category,abc_class,shelf_life_months,overstock_days,total_days,avg_days_of_cover,max_days_of_cover,avg_stock_value_inr,overstock_pct
+SKU0040,Tetanus Toxoid,Vaccines & Biologics,B,24,567,3655,37.2,106.0,89595.77761969905,15.51
+SKU0056,Fluconazole 150mg,Dermatology,B,36,558,3655,37.4,90.4,53026.64542818057,15.27
+SKU0014,Glimepiride 2mg,Antidiabetics,B,36,550,3655,38.7,107.0,53585.928842681256,15.05
+SKU0018,Vildagliptin 50mg,Antidiabetics,B,24,486,3655,37.1,99.8,69526.48105335157,13.3
+SKU0053,Multivitamin,Vitamins & Supplements,B,24,471,3655,35.3,88.4,55750.11121751026,12.89
+SKU0036,Rabeprazole 20mg,Gastro,B,36,444,3655,34.7,99.9,66905.78110807113,12.15
+SKU0021,Telmisartan 40mg,Cardiovascular,B,36,420,3655,34.7,85.0,84688.02201915185,11.49
+SKU0001,Amoxicillin 500mg,Antibiotics,B,36,417,3655,35.2,95.1,112718.05673871409,11.41
+SKU0051,Calcium + D3,Vitamins & Supplements,B,24,377,3655,35.1,85.5,70653.01634199727,10.31
+SKU0032,Omeprazole 20mg,Gastro,B,24,357,3655,34.5,87.7,70022.803874145,9.77

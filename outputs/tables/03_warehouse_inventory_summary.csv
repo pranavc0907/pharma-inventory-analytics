@@ -1,0 +1,6 @@
+warehouse_id,city,region,demand_size_factor,avg_stock_value_lakhs,avg_stock_units,total_demand_millions,stock_value_share_pct,demand_share_pct,avg_days_of_cover
+WH-DEL,Gurugram (Delhi NCR),North,1.2,84.62,677370.0,19.27,23.2,23.74,25.2
+WH-MUM,Bhiwandi (Mumbai),West,1.25,83.81,708962.0,20.45,22.98,25.19,24.73
+WH-BLR,Bengaluru,South,1.0,73.44,589356.0,16.13,20.13,19.87,26.38
+WH-HYD,Hyderabad,South,0.85,65.31,511194.0,14.13,17.91,17.41,26.47
+WH-KOL,Kolkata,East,0.7,57.56,424733.0,11.19,15.78,13.79,28.02

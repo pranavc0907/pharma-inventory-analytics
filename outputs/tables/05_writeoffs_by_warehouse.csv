@@ -1,0 +1,6 @@
+warehouse_id,city,expired_lakhs,cc_events,cc_lakhs,elevated_risk_days,total_writeoff_lakhs,writeoff_pct_of_cogs
+WH-MUM,Bhiwandi (Mumbai),13.73,7,8.72,290,22.45,0.86
+WH-DEL,Gurugram (Delhi NCR),14.36,3,3.91,343,18.27,0.72
+WH-BLR,Bengaluru,14.3,4,2.01,456,16.31,0.79
+WH-KOL,Kolkata,12.49,3,1.21,674,13.7,0.91
+WH-HYD,Hyderabad,12.61,2,0.86,352,13.47,0.73

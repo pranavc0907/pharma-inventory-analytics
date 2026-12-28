@@ -1,0 +1,13 @@
+metric,value_lakhs,data_type,value_crores
+Sales Value (Revenue),12894.93,Simulated actual,128.95
+COGS (Issued × Unit Cost),10561.72,Simulated actual,105.62
+Gross Profit (Sales - COGS),2333.21,Calculated,23.33
+Avg Daily Inventory Value,364.74,Simulated actual,3.65
+Ending Inventory Value (2025-12-31),390.82,Simulated actual,3.91
+In-Transit Open PO Value (127 POs),206.19,Simulated actual,2.06
+Ordering Cost (Fixed PO cost),250.27,Simulated actual,2.5
+Holding Cost (22%/yr formula),160.7,Simulated actual,1.61
+Expired Write-Off Value (at cost),67.49,Simulated actual,0.67
+Cold-Chain Excursion Loss (at cost),16.72,Simulated actual,0.17
+Lost Sales Value (at selling price),100.96,Estimated revenue,1.01
+Short-Shipped PO Value (at cost),297.02,Simulated actual,2.97

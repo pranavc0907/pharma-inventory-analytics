@@ -1,0 +1,9 @@
+supplier_id,supplier_name,planned_lead_time_mean_days,delivery_reliability,cold_chain_capable,received_pos,avg_actual_lt,sd_actual_lt,avg_delay_days,max_delay_days,late_strict_pct,late_over_2d_pct,actual_full_delivery_pct,short_shipped_lakhs,received_cr,promised_rel_pct
+SUP05,Apex Lifesciences,18,0.8,False,1025,19.93,6.11,0.51,24.0,47.5,29.9,80.6,49.72,9.36,80.0
+SUP04,CuraChem Industries,12,0.85,False,561,13.73,4.62,0.51,23.0,46.5,25.0,86.1,23.96,5.98,85.0
+SUP07,BioSerum India,16,0.88,True,163,17.02,2.9,0.26,8.0,44.8,22.7,85.9,23.73,4.58,88.0
+SUP02,Medora Biotech,14,0.92,True,894,15.49,4.09,0.24,17.0,43.3,17.1,91.5,131.32,45.98,92.0
+SUP06,NovaCure Pharma,10,0.9,False,664,11.34,3.26,0.24,12.0,43.2,11.9,89.5,23.86,7.9,90.0
+SUP03,Vitalis Generics,9,0.94,False,1572,9.78,1.7,-0.0,5.0,36.8,5.5,94.5,32.2,18.01,94.0
+SUP01,Zenith Pharma Labs,7,0.96,False,1027,7.77,1.45,-0.03,4.0,31.5,1.9,96.2,6.31,5.31,96.0
+SUP08,Sunrise Formulations,6,0.97,False,1579,6.8,1.28,0.01,3.0,30.7,0.6,97.3,5.93,7.32,97.0

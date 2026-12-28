@@ -1,0 +1,11 @@
+sku_id,product_name,category,storage_condition,shelf_life_months,expired_units,expired_lakhs,cc_lakhs,total_writeoff_lakhs,avg_doc
+SKU0037,Influenza Vaccine PFS,Vaccines & Biologics,Cold Chain 2-8C,12,1283,8.73,0.67,9.4,26.8
+SKU0038,Hepatitis B Vaccine,Vaccines & Biologics,Cold Chain 2-8C,24,368,1.09,3.91,5.0,26.9
+SKU0046,Trastuzumab 440mg,Oncology,Cold Chain 2-8C,24,0,0.0,4.12,4.12,21.7
+SKU0055,Clobetasol Cream 30g,Dermatology,Ambient,24,5915,4.12,0.0,4.12,33.7
+SKU0057,Mupirocin Ointment 5g,Dermatology,Ambient,24,5365,3.52,0.0,3.52,35.5
+SKU0017,Insulin Aspart Pen,Antidiabetics,Cold Chain 2-8C,24,61,0.47,2.9,3.36,24.5
+SKU0004,Cefixime 200mg,Antibiotics,Ambient,24,27880,3.15,0.0,3.15,33.9
+SKU0040,Tetanus Toxoid,Vaccines & Biologics,Cold Chain 2-8C,24,5021,2.52,0.58,3.1,37.2
+SKU0039,Rabies Vaccine,Vaccines & Biologics,Cold Chain 2-8C,24,97,0.6,2.23,2.83,25.6
+SKU0044,Capecitabine 500mg,Oncology,Ambient,24,2797,2.78,0.0,2.78,35.5

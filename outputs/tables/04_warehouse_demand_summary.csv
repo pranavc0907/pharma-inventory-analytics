@@ -1,0 +1,6 @@
+warehouse_id,city,region,demand_size_factor,demand_m,sales_cr,unfulfilled_units,total_demand_units,unfulfilled_pct,demand_share_pct
+WH-MUM,Bhiwandi (Mumbai),West,1.25,20.45,31.95,307433,20447550,1.5,25.19
+WH-DEL,Gurugram (Delhi NCR),North,1.2,19.27,30.97,358127,19271715,1.86,23.74
+WH-BLR,Bengaluru,South,1.0,16.13,25.1,261622,16132644,1.62,19.87
+WH-HYD,Hyderabad,South,0.85,14.13,22.58,253197,14127224,1.79,17.41
+WH-KOL,Kolkata,East,0.7,11.19,18.34,207588,11191652,1.85,13.79

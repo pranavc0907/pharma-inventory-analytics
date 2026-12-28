@@ -1,0 +1,4 @@
+abc_class,sku_count,annual_cogs_cr,avg_stock_value_cr,inventory_turnover_x,avg_days_of_cover,holding_cost_lakhs,stockout_rate_pct
+A,23,41.96,2.81,14.93,28.4,123.63,0.42
+B,20,8.06,0.74,10.89,34.3,32.61,0.46
+C,17,2.71,0.1,27.1,13.5,4.47,3.72

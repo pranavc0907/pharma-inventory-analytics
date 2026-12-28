@@ -1,0 +1,11 @@
+sku_id,product_name,category,supplier_name,service_stockout_days,zero_stock_eod_days,unfulfilled_units,lost_sales_lakhs,stockout_rate_pct
+SKU0010,Aceclofenac 100mg,Analgesics,Apex Lifesciences,323,323,191750,4.99,8.84
+SKU0022,Metoprolol 50mg,Cardiovascular,Apex Lifesciences,288,288,157213,4.59,7.88
+SKU0008,Ibuprofen 400mg,Analgesics,Apex Lifesciences,275,275,218525,4.0,7.52
+SKU0005,Doxycycline 100mg,Antibiotics,CuraChem Industries,260,262,62348,3.48,7.11
+SKU0009,Diclofenac 50mg,Analgesics,NovaCure Pharma,199,201,144422,1.91,5.44
+SKU0011,Tramadol 50mg,Analgesics,Sunrise Formulations,134,135,13289,0.79,3.67
+SKU0048,Methotrexate 2.5mg,Oncology,Zenith Pharma Labs,110,110,2794,0.23,3.01
+SKU0028,Cetirizine 10mg,Respiratory,Vitalis Generics,107,107,103641,1.15,2.93
+SKU0029,Levocetirizine 5mg,Respiratory,Vitalis Generics,93,93,65571,1.54,2.54
+SKU0035,Domperidone 10mg,Gastro,Sunrise Formulations,90,90,52321,1.07,2.46

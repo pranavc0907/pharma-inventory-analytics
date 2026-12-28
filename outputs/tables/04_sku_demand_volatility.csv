@@ -1,0 +1,109 @@
+sku_id,product_name,category,abc_class,xyz_class,demand_cv_weekly
+SKU0046,Trastuzumab 440mg,Oncology,A,Z,0.504
+SKU0057,Mupirocin Ointment 5g,Dermatology,A,Z,0.414
+SKU0044,Capecitabine 500mg,Oncology,A,Z,0.385
+SKU0003,Ciprofloxacin 500mg,Antibiotics,B,Z,0.382
+SKU0043,Paclitaxel 100mg Inj,Oncology,A,Z,0.376
+SKU0036,Rabeprazole 20mg,Gastro,B,Z,0.369
+SKU0001,Amoxicillin 500mg,Antibiotics,B,Z,0.358
+SKU0033,Ondansetron 4mg,Gastro,C,Z,0.357
+SKU0034,ORS Sachet,Gastro,B,Z,0.356
+SKU0031,Pantoprazole 40mg,Gastro,A,Z,0.353
+SKU0009,Diclofenac 50mg,Analgesics,C,Z,0.353
+SKU0035,Domperidone 10mg,Gastro,C,Z,0.348
+SKU0055,Clobetasol Cream 30g,Dermatology,A,Z,0.348
+SKU0005,Doxycycline 100mg,Antibiotics,C,Z,0.347
+SKU0028,Cetirizine 10mg,Respiratory,C,Z,0.346
+SKU0011,Tramadol 50mg,Analgesics,C,Z,0.342
+SKU0039,Rabies Vaccine,Vaccines & Biologics,A,Z,0.34
+SKU0056,Fluconazole 150mg,Dermatology,B,Z,0.338
+SKU0032,Omeprazole 20mg,Gastro,B,Z,0.337
+SKU0060,Terbinafine 250mg,Dermatology,C,Z,0.333
+SKU0022,Metoprolol 50mg,Cardiovascular,C,Z,0.33
+SKU0010,Aceclofenac 100mg,Analgesics,C,Z,0.329
+SKU0030,Dextromethorphan Syrup 100ml,Respiratory,A,Z,0.328
+SKU0002,Azithromycin 500mg,Antibiotics,A,Z,0.328
+SKU0053,Multivitamin,Vitamins & Supplements,B,Z,0.318
+SKU0048,Methotrexate 2.5mg,Oncology,C,Z,0.318
+SKU0058,Ketoconazole Shampoo 100ml,Dermatology,A,Z,0.315
+SKU0039,Rabies Vaccine,Vaccines & Biologics,A,Y,0.309
+SKU0005,Doxycycline 100mg,Antibiotics,C,Y,0.301
+SKU0002,Azithromycin 500mg,Antibiotics,A,Y,0.301
+SKU0034,ORS Sachet,Gastro,B,Y,0.3
+SKU0055,Clobetasol Cream 30g,Dermatology,A,Y,0.298
+SKU0048,Methotrexate 2.5mg,Oncology,C,Y,0.297
+SKU0001,Amoxicillin 500mg,Antibiotics,B,Y,0.296
+SKU0011,Tramadol 50mg,Analgesics,C,Y,0.293
+SKU0006,Metronidazole 400mg,Antibiotics,C,Y,0.291
+SKU0053,Multivitamin,Vitamins & Supplements,B,Y,0.291
+SKU0022,Metoprolol 50mg,Cardiovascular,C,Y,0.29
+SKU0059,Adapalene Gel 15g,Dermatology,B,Y,0.29
+SKU0035,Domperidone 10mg,Gastro,C,Y,0.285
+SKU0004,Cefixime 200mg,Antibiotics,A,Y,0.283
+SKU0031,Pantoprazole 40mg,Gastro,A,Y,0.282
+SKU0014,Glimepiride 2mg,Antidiabetics,B,Y,0.282
+SKU0003,Ciprofloxacin 500mg,Antibiotics,B,Y,0.282
+SKU0056,Fluconazole 150mg,Dermatology,B,Y,0.282
+SKU0033,Ondansetron 4mg,Gastro,C,Y,0.28
+SKU0026,Montelukast 10mg,Respiratory,B,Y,0.279
+SKU0030,Dextromethorphan Syrup 100ml,Respiratory,A,Y,0.279
+SKU0042,Erythropoietin 4000IU,Vaccines & Biologics,A,Y,0.278
+SKU0018,Vildagliptin 50mg,Antidiabetics,B,Y,0.278
+SKU0058,Ketoconazole Shampoo 100ml,Dermatology,A,Y,0.277
+SKU0036,Rabeprazole 20mg,Gastro,B,Y,0.275
+SKU0028,Cetirizine 10mg,Respiratory,C,Y,0.274
+SKU0045,Imatinib 400mg,Oncology,A,Y,0.273
+SKU0009,Diclofenac 50mg,Analgesics,C,Y,0.271
+SKU0012,Naproxen 250mg,Analgesics,C,Y,0.27
+SKU0010,Aceclofenac 100mg,Analgesics,C,Y,0.269
+SKU0017,Insulin Aspart Pen,Antidiabetics,A,Y,0.268
+SKU0037,Influenza Vaccine PFS,Vaccines & Biologics,A,Y,0.265
+SKU0029,Levocetirizine 5mg,Respiratory,C,Y,0.26
+SKU0007,Paracetamol 650mg,Analgesics,B,Y,0.257
+SKU0040,Tetanus Toxoid,Vaccines & Biologics,B,Y,0.255
+SKU0041,Typhoid Conjugate Vaccine,Vaccines & Biologics,A,Y,0.255
+SKU0021,Telmisartan 40mg,Cardiovascular,B,Y,0.255
+SKU0032,Omeprazole 20mg,Gastro,B,Y,0.255
+SKU0057,Mupirocin Ointment 5g,Dermatology,A,Y,0.254
+SKU0049,Vitamin D3 60K,Vitamins & Supplements,A,Y,0.253
+SKU0008,Ibuprofen 400mg,Analgesics,C,Y,0.247
+SKU0038,Hepatitis B Vaccine,Vaccines & Biologics,A,Y,0.245
+SKU0054,Zinc 50mg,Vitamins & Supplements,C,Y,0.244
+SKU0027,Budesonide Inhaler 200mcg,Respiratory,A,Y,0.243
+SKU0025,Salbutamol Inhaler 100mcg,Respiratory,A,Y,0.242
+SKU0005,Doxycycline 100mg,Antibiotics,C,X,0.239
+SKU0006,Metronidazole 400mg,Antibiotics,C,X,0.239
+SKU0028,Cetirizine 10mg,Respiratory,C,X,0.236
+SKU0041,Typhoid Conjugate Vaccine,Vaccines & Biologics,A,X,0.234
+SKU0032,Omeprazole 20mg,Gastro,B,X,0.23
+SKU0040,Tetanus Toxoid,Vaccines & Biologics,B,X,0.228
+SKU0057,Mupirocin Ointment 5g,Dermatology,A,X,0.224
+SKU0037,Influenza Vaccine PFS,Vaccines & Biologics,A,X,0.224
+SKU0049,Vitamin D3 60K,Vitamins & Supplements,A,X,0.224
+SKU0047,Letrozole 2.5mg,Oncology,C,X,0.221
+SKU0007,Paracetamol 650mg,Analgesics,B,X,0.22
+SKU0030,Dextromethorphan Syrup 100ml,Respiratory,A,X,0.215
+SKU0054,Zinc 50mg,Vitamins & Supplements,C,X,0.209
+SKU0038,Hepatitis B Vaccine,Vaccines & Biologics,A,X,0.208
+SKU0012,Naproxen 250mg,Analgesics,C,X,0.207
+SKU0023,Clopidogrel 75mg,Cardiovascular,B,X,0.2
+SKU0027,Budesonide Inhaler 200mcg,Respiratory,A,X,0.198
+SKU0016,Insulin Glargine 100IU/ml,Antidiabetics,A,X,0.197
+SKU0004,Cefixime 200mg,Antibiotics,A,X,0.196
+SKU0003,Ciprofloxacin 500mg,Antibiotics,B,X,0.195
+SKU0026,Montelukast 10mg,Respiratory,B,X,0.188
+SKU0052,Iron + Folic Acid,Vitamins & Supplements,C,X,0.186
+SKU0060,Terbinafine 250mg,Dermatology,C,X,0.181
+SKU0008,Ibuprofen 400mg,Analgesics,C,X,0.181
+SKU0010,Aceclofenac 100mg,Analgesics,C,X,0.18
+SKU0033,Ondansetron 4mg,Gastro,C,X,0.179
+SKU0025,Salbutamol Inhaler 100mcg,Respiratory,A,X,0.178
+SKU0020,Atorvastatin 20mg,Cardiovascular,A,X,0.175
+SKU0029,Levocetirizine 5mg,Respiratory,C,X,0.175
+SKU0059,Adapalene Gel 15g,Dermatology,B,X,0.171
+SKU0019,Amlodipine 5mg,Cardiovascular,B,X,0.146
+SKU0051,Calcium + D3,Vitamins & Supplements,B,X,0.144
+SKU0015,Sitagliptin 100mg,Antidiabetics,A,X,0.142
+SKU0024,Losartan 50mg,Cardiovascular,B,X,0.14
+SKU0013,Metformin 500mg,Antidiabetics,B,X,0.139
+SKU0050,Methylcobalamin 1500mcg,Vitamins & Supplements,B,X,0.128

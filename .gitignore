@@ -1,0 +1,22 @@
+# Raw & large datasets (see data/README.md for download instructions)
+data/raw/*.csv
+data/processed/*.csv
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Power BI temporary/backup files
+*.pbix.tmp
+*.log

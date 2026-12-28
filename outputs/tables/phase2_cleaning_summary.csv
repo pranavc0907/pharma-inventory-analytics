@@ -1,0 +1,10 @@
+file,rows,columns,size_mb,null_cells
+fact_inventory_daily_clean.csv,219300,58,62.562,635322
+fact_purchase_orders_clean.csv,7612,26,1.238,1397
+bridge_po_receipts.csv,7485,7,0.525,0
+fact_events_clean.csv,60,12,0.005,210
+dim_sku_clean.csv,60,21,0.008,0
+dim_sku_warehouse_clean.csv,300,14,0.042,0
+dim_warehouse_clean.csv,5,10,0.0,0
+dim_supplier_clean.csv,8,6,0.0,0
+dim_calendar_clean.csv,731,13,0.041,0

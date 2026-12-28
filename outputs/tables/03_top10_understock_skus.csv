@@ -1,0 +1,11 @@
+sku_id,product_name,category,abc_class,supplier_name,critical_days,zero_stock_days,service_stockout_days,critical_or_out_days,avg_days_of_cover
+SKU0010,Aceclofenac 100mg,Analgesics,C,Apex Lifesciences,577,323,323,900,14.0
+SKU0008,Ibuprofen 400mg,Analgesics,C,Apex Lifesciences,588,275,275,863,12.9
+SKU0022,Metoprolol 50mg,Cardiovascular,C,Apex Lifesciences,514,288,288,802,16.6
+SKU0046,Trastuzumab 440mg,Oncology,A,Medora Biotech,718,31,21,749,21.7
+SKU0005,Doxycycline 100mg,Antibiotics,C,CuraChem Industries,402,262,260,664,13.9
+SKU0009,Diclofenac 50mg,Analgesics,C,NovaCure Pharma,247,201,199,448,14.2
+SKU0028,Cetirizine 10mg,Respiratory,C,Vitalis Generics,206,107,107,313,13.0
+SKU0039,Rabies Vaccine,Vaccines & Biologics,A,Medora Biotech,280,25,22,305,25.6
+SKU0027,Budesonide Inhaler 200mcg,Respiratory,A,Apex Lifesciences,253,34,34,287,27.7
+SKU0048,Methotrexate 2.5mg,Oncology,C,Zenith Pharma Labs,168,110,110,278,15.2
