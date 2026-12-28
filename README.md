@@ -6,7 +6,7 @@ This data analytics portfolio project studies two years (2024–2025) of distrib
 
 `Python` · `Pandas` · `NumPy` · `Matplotlib` · `MySQL 8.0` · `Power BI`
 
-> ⚠️ **The data is 100% synthetic.** It comes from [`chandanc5525/pharma-inventory-optimization`](https://github.com/chandanc5525/pharma-inventory-optimization) and does not represent any real company.
+>  **The data is 100% synthetic.** It comes from [`chandanc5525/pharma-inventory-optimization`](https://github.com/chandanc5525/pharma-inventory-optimization) and does not represent any real company.
 
 **Quick links:** [Business report](reports/business_recommendations.md) · [SQL queries](sql/pharma_analysis.sql) · [Power BI guide](dashboard/POWER_BI_BUILD_GUIDE.md) · [Data setup](data/README.md)
 
